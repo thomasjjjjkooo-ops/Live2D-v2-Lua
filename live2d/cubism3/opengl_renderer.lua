@@ -53,7 +53,9 @@ void main() {
 ]]
 
 local FRAGMENT_SHADER = [[
+#ifdef GL_ES
 precision mediump float;
+#endif
 
 varying vec2 v_uv;
 varying float v_opacity;
